@@ -32,8 +32,8 @@ async def get_name(message: types.Message):
         if temp and name.lower().strip() == str(temp).strip().lower():
             prc = sheet.cell(row=row, column=2).value
             await message.answer(f'📊Твой процент посещаемости - {prc}')
-            photo = FSInputFile(f'{row}.jpg')
-            await message.answer_photo(photo)
+            #photo = FSInputFile(f'{row}.jpg')
+            #await message.answer_photo(photo)
             name_found = True
             break
     if not name_found:
